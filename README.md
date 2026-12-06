@@ -59,7 +59,7 @@ Every build ships with OAuth, role-based access, audit logs, rate limits and hum
 | Project | What it does |
 |---|---|
 | [**SajiCode**](https://github.com/raheesahmed/sajicode) | 17-agent autonomous engineering CLI — plans, codes, reviews and ships software |
-| [**MediVoice AI**](https://github.com/raheesahmed/medivoice-ai) | Real-time voice AI for medical practices: calls, bookings, refill requests |
+| [**Dr Smith Voice Agent**](https://github.com/raheesahmed/DrSmithVoiceAgent) | Real-time voice AI receptionist for medical practices: patient calls, bookings, prescription refill requests |
 | [**LangGraph Agents Template**](https://github.com/raheesahmed/LangGraph-Agents-Template) | Production-ready LangGraph starter: multiple agent patterns, streaming, observability |
 
 <details>
