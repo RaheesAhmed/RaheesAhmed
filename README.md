@@ -23,7 +23,7 @@ I find the workflow in a business that is slow, manual or error-prone, build the
 
 ```txt
 $30,000+ earned on Upwork   ·   100% Job Success   ·   Top Rated
-311★ GitHub   ·   3 npm packages   ·   6 MCP servers in production
+320★ GitHub   ·   3 npm packages   ·   6 MCP servers in production
 10,000+ documents/day processed in production   ·   99.2% less processing time
 ```
 
@@ -67,14 +67,12 @@ Every build ships with OAuth, role-based access, audit logs, rate limits and hum
 
 | Project | What it does |
 |---|---|
-| [FLUX Protocol](https://github.com/raheesahmed/flux-protocol) | Connectivity layer between AI systems and external tools |
 | [code-context-mcp](https://github.com/raheesahmed/code-context-mcp) | Semantic context for AI coding workflows |
 | [WorkFlow AI](https://github.com/raheesahmed/workflowweb) | Turns spoken workflow ideas into n8n / Zapier / Make automations |
 | [n8nCopilot](https://github.com/raheesahmed/n8nCopilot) | Generates n8n workflows with structured memory |
 | [ContextPilot](https://github.com/raheesahmed/ContextPilot) | Context retrieval that reduces hallucinations in AI coding |
 | [Browser Agent](https://github.com/raheesahmed/browseragent) | Vision-first browser automation agent |
 | [WhatsApp Bot](https://github.com/raheesahmed/WhatsApp-Bot) | AI WhatsApp chatbot with admin dashboard and analytics |
-| [Code to Cash](https://github.com/raheesahmed/Code-to-Cash) | Multi-agent system that turns product ideas into shipped software |
 | [AI Design Assistant](https://github.com/raheesahmed/AI-Design-Assistant) | Gemini inside Adobe Illustrator |
 
 </details>
